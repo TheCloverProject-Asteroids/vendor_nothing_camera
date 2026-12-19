@@ -4,11 +4,14 @@
 #
 
 $(call soong_config_set,camera,package_name,com.nothing.camera)
+$(call soong_config_set_bool,nothing_camera,asteroids,true)
 
 PRODUCT_PACKAGES += \
     NTCamera \
     libntcam_client \
     libntcam_session_shim \
+    libcamera_identity_shim \
+    libcamera_identity_shim_system_ext \
     libglyph_lights_shim \
     ntcam_offlineproc \
     libofflineproc_shim \
